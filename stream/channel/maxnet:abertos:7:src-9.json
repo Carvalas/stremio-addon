@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "Globo Verde Mares(CDN)",
+      "title": "Globo Verde Mares(CDN)",
+      "url": "http://dns.explouddev.com:80/live/992005733/61992005733/2434.m3u8"
+    }
+  ]
+}

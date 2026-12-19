@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "SBT RS (CDN)",
+      "title": "SBT RS (CDN)",
+      "url": "http://dns.explouddev.com:80/live/992005733/61992005733/244181.m3u8"
+    }
+  ]
+}
