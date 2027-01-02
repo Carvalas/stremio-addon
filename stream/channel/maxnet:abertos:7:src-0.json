@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "Globo BA(CDN)",
+      "title": "Globo BA(CDN)",
+      "url": "http://dns.explouddev.com:80/292330036/5179425/2423.m3u8"
+    }
+  ]
+}
